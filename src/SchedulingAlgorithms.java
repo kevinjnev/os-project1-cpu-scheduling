@@ -22,7 +22,7 @@ public class SchedulingAlgorithms {
         // process isnt done this loop keeps running (until all are finished and none have not arrived yet)
         while (next < processes.size() || !ready.isEmpty() || runningProcess != null) {
 
-            // Adds any new arrivals
+            // Checks that any process that has arrived is added to the ready line
             while (next < processes.size() && processes.get(next).arrivalTime <= time)
                 ready.add(processes.get(next++));
 
